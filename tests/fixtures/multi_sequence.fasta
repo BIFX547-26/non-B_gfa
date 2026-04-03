@@ -1,0 +1,6 @@
+>sequence_1 Test sequence for inverted repeats
+ACGTACGTACGTACGTACGTACGTACGTACGTACGTACGT
+>sequence_2 Test sequence for G-quadruplex
+GGGGTTTTGGGGTTTTGGGGTTTTGGGGTTTT
+>sequence_3 Test sequence for direct repeats
+AAAAAAAAAATTTTTTTTTTAAAAAAAAAATTTTTTTTTT

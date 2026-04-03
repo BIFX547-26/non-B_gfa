@@ -1,0 +1,11 @@
+include LICENSE
+include README.md
+include pyproject.toml
+recursive-include nonb_dna *.py
+recursive-include nonb_dna *.so *.dll *.dylib
+recursive-include non-B_gfa *.c *.h Makefile
+recursive-include docs *.md *.rst
+recursive-include tests *.py
+recursive-include tests/fixtures *.fasta *.fa *.gff *.tsv
+global-exclude __pycache__
+global-exclude *.py[co]

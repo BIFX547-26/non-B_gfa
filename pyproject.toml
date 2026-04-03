@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nonb-dna"
+version = "1.0.0"
+description = "Python package for detecting non-B DNA forming motifs in genomic sequences"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "NCI-Frederick/Frederick National Lab"},
+]
+keywords = ["bioinformatics", "genomics", "dna", "non-b-dna", "motif-detection"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "biopython>=1.79",
+    "numpy>=1.20.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=3.0",
+    "black>=22.0",
+    "flake8>=4.0",
+]
+docs = [
+    "sphinx>=4.0",
+    "sphinx-rtd-theme>=1.0",
+]
+
+[project.urls]
+Homepage = "https://nonb-abcc.ncifcrf.gov/apps/site/default"
+Repository = "https://github.com/your-org/nonb-dna"
+
+[project.scripts]
+nonb-dna = "nonb_dna.cli:main"
+
+[tool.setuptools]
+packages = ["nonb_dna", "nonb_dna._c_extensions"]
+
+[tool.setuptools.package-data]
+nonb_dna = ["*.so", "*.dll", "*.dylib"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --cov=nonb_dna --cov-report=html --cov-report=term-missing"
+
+[tool.black]
+line-length = 88
+target-version = ["py38", "py39", "py310", "py311"]

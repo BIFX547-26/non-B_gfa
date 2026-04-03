@@ -1,0 +1,34 @@
+##gff-version 2
+##source nonb_dna
+##date 2026-04-02
+##sequence-region example_sequence
+example_sequence	nonb_dna	Inverted_Repeat	2	41	.	+	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Inverted_Repeat	2	19	.	-	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Direct_Repeat	20	39	.	-	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Direct_Repeat	40	63	.	-	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Mirror_Repeat	46	73	.	+	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Inverted_Repeat	64	87	.	-	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Inverted_Repeat	74	113	.	+	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Inverted_Repeat	109	142	.	-	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Inverted_Repeat	114	145	.	+	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Z_DNA	147	150	.	+	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	151	154	.	+	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	155	158	.	+	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	159	162	.	+	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	163	166	.	+	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	167	170	.	+	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	171	174	.	+	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Inverted_Repeat	173	212	.	-	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Inverted_Repeat	198	215	.	+	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Direct_Repeat	213	245	.	-	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Direct_Repeat	223	246	.	+	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Direct_Repeat	247	266	.	+	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Z_DNA	249	252	.	-	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	253	256	.	-	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	257	260	.	-	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	261	264	.	-	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	265	268	.	-	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Inverted_Repeat	267	284	.	+	.	Loop=0;Repeats=1;Special=1
+example_sequence	nonb_dna	Z_DNA	269	272	.	-	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	273	276	.	-	.	Loop=15;Repeats=0
+example_sequence	nonb_dna	Z_DNA	277	280	.	-	.	Loop=15;Repeats=0
